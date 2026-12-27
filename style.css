@@ -49,3 +49,27 @@ body[data-theme="paper"] { background: #f2f2f2; }
   font: 13px/1.5 ui-monospace, Menlo, monospace;
 }
 #toast pre { margin-top: 8px; padding: 8px; background: #000; border-radius: 6px; white-space: pre-wrap; user-select: text; }
+
+/* Always visible photo upload button */
+#upload-bar {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 1000;
+}
+
+#upload-bar .button {
+  display: inline-block;
+  background: #00bcd4;
+  color: #000;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 25px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#upload-bar .button:hover {
+  background: #ffffff;
+  color: #000;
+}
